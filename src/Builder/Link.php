@@ -12,7 +12,7 @@
 namespace HusseinSayed\Links\Builder;
 
 use HusseinSayed\Links\Models\Link as Linker;
-
+use Illuminate\Support\Str;
 /**
  * This is the link class.
  *
@@ -46,7 +46,7 @@ class Link
      */
     public function randomString($length = 10)
     {
-        return str_random($length);
+        return Str::random($length);
     }
 
     /**
